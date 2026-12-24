@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>London Underground · CANOPY Geometry</title>
+  <meta name="description" content="Project home for the CANOPY Geometry London Underground viewer and its station and line atlas.">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f7f8f5; color: #13223b; font-family: "Helvetica Neue", Arial, sans-serif }
+    main { max-width: 1440px; margin: auto; padding: 0 6vw }
+    header { display: flex; gap: .65rem; align-items: center; padding: 2rem 0; border-bottom: 1px solid #cdd3d7 }
+    header strong { letter-spacing: .1em }
+    header span { color: #566275 }
+    section { display: grid; grid-template-columns: 1.15fr 1fr; gap: 4vw; align-items: center; min-height: calc(100svh - 100px); padding: 3rem 0 }
+    h1 { font-size: clamp(3rem, 7.1vw, 7.2rem); letter-spacing: -.068em; line-height: .98; margin: 0 }
+    p { font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.5; max-width: 35ch; color: #495971; margin: 1.6rem 0 2.1rem }
+    nav { display: flex; flex-wrap: wrap; gap: .8rem 1.7rem }
+    a { display: inline-flex; align-items: center; gap: .5em; color: #173ebe; font-weight: 600; padding: .5rem 0; text-decoration: none; border-bottom: 1px solid }
+    a:hover { color: #101d43 }
+    a:focus-visible { outline: 3px solid #173ebe; outline-offset: 5px }
+    .diagram { width: 100%; display: block }
+    @media (max-width: 760px) {
+      main { padding: 0 7vw }
+      header { padding: 1.3rem 0 }
+      section { grid-template-columns: 1fr; gap: 2.5rem; min-height: auto; padding: 3.5rem 0 2rem }
+      h1 { font-size: 12.5vw }
+      p { margin: 1.25rem 0 }
+      nav { font-size: .94rem; column-gap: 1.1rem }
+      .diagram { max-width: 420px; margin: auto }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <path fill="#2045cb" d="M0 10 15 2l15 8-15 8zM0 16l4-2 11 6 11-6 4 2-15 8zM0 22l4-2 11 6 11-6 4 2-15 8z"/>
+      </svg>
+      <strong>CANOPY</strong><span>Geometry</span>
+    </header>
+    <section>
+      <div>
+        <h1>London<br>Underground</h1>
+        <p>We’re building a 3D viewer for London’s Underground stations and lines.</p>
+        <nav aria-label="GitHub repositories">
+          <a href="https://github.com/CANOPY-WORLD/canopy-geometry-tube">Viewer code <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/CANOPY-WORLD/canopy-geometry-tube-atlas">Station and line data <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+      <svg class="diagram" viewBox="0 0 480 460" aria-hidden="true">
+        <defs>
+          <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+            <circle cx="10" cy="10" r="1.35" fill="#c6d0dc"/>
+          </pattern>
+          <circle id="stop" r="8" stroke-width="5" fill="white"/>
+          <circle id="hub" r="14" stroke="#13223b" stroke-width="6" fill="white"/>
+        </defs>
+        <rect width="480" height="460" fill="url(#grid)"/>
+        <g fill="none" stroke-width="13" stroke-linecap="round">
+          <g stroke="#058373">
+            <path d="M90 30v80q0 20 20 40l180 180q20 20 40 20h120"/>
+            <use href="#stop" x="90" y="30"/><use href="#stop" x="90" y="90"/>
+            <use href="#stop" x="270" y="310"/><use href="#stop" x="390" y="350"/>
+            <use href="#stop" x="450" y="350"/>
+          </g>
+          <g stroke="#ef6029">
+            <path d="M30 370h70q20 0 40-20l170-170q20-20 40-20h100"/>
+            <use href="#stop" x="30" y="370"/><use href="#stop" x="170" y="320"/>
+            <use href="#stop" x="290" y="200"/><use href="#stop" x="390" y="160"/>
+            <use href="#stop" x="450" y="160"/>
+          </g>
+          <g stroke="#224acc">
+            <path d="M30 190h160q40 0 40-40v-20q0-40 40-40h180M150 190q40 0 40 40v200"/>
+            <use href="#stop" x="30" y="190"/><use href="#stop" x="90" y="190"/>
+            <use href="#stop" x="190" y="250"/><use href="#stop" x="190" y="370"/>
+            <use href="#stop" x="190" y="430"/><use href="#stop" x="230" y="130"/>
+            <use href="#stop" x="350" y="90"/><use href="#stop" x="450" y="90"/>
+          </g>
+          <use href="#hub" x="150" y="190"/><use href="#hub" x="225" y="265"/>
+          <use href="#hub" x="190" y="300"/>
+        </g>
+      </svg>
+    </section>
+  </main>
+</body>
+</html>
