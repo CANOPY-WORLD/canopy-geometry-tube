@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>London Underground · CANOPY Geometry</title>
-  <meta name="description" content="Project home for the CANOPY Geometry London Underground viewer and its station and line atlas.">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Explore 48 scenes across eight London Underground stations in 3D, from street entrances to platforms.">
   <style>
     * { box-sizing: border-box }
     body { margin: 0; background: #f7f8f5; color: #13223b; font-family: "Helvetica Neue", Arial, sans-serif }
@@ -17,6 +18,8 @@
     p { font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.5; max-width: 35ch; color: #495971; margin: 1.6rem 0 2.1rem }
     nav { display: flex; flex-wrap: wrap; gap: .8rem 1.7rem }
     a { display: inline-flex; align-items: center; gap: .5em; color: #173ebe; font-weight: 600; padding: .5rem 0; text-decoration: none; border-bottom: 1px solid }
+    .explore { background: #2045cb; color: white; border: 0; border-radius: .55rem; padding: 1rem 1.35rem; margin-bottom: 1.6rem }
+    .explore:hover { background: #142d8c; color: white }
     a:hover { color: #101d43 }
     a:focus-visible { outline: 3px solid #173ebe; outline-offset: 5px }
     .diagram { width: 100%; display: block }
@@ -42,7 +45,8 @@
     <section>
       <div>
         <h1>London<br>Underground</h1>
-        <p>We’re building a 3D viewer for London’s Underground stations and lines.</p>
+        <p>Explore eight stations in 3D, from the street entrances to the platforms beneath London.</p>
+        <a class="explore" href="./stations/">Explore stations <span aria-hidden="true">→</span></a>
         <nav aria-label="GitHub repositories">
           <a href="https://github.com/CANOPY-WORLD/canopy-geometry-tube">Viewer code <span aria-hidden="true">↗</span></a>
           <a href="https://github.com/CANOPY-WORLD/canopy-geometry-tube-atlas">Station and line data <span aria-hidden="true">↗</span></a>

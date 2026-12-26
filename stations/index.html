@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Station preview · CANOPY Geometry</title>
+  <link rel="stylesheet" href="preview.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../" aria-label="CANOPY Geometry home">
+      <svg width="27" height="27" viewBox="0 0 30 30" aria-hidden="true"><path fill="#2045cb" d="M0 10 15 2l15 8-15 8zM0 16l4-2 11 6 11-6 4 2-15 8zM0 22l4-2 11 6 11-6 4 2-15 8z"/></svg>
+      <strong>CANOPY</strong> <span>Geometry</span>
+    </a>
+    <span class="project">London Underground</span>
+    <a id="atlas" href="https://github.com/CANOPY-WORLD/canopy-geometry-tube-atlas">Atlas ↗</a>
+  </header>
+  <main>
+    <aside>
+      <h2>Station index</h2>
+      <input id="search" type="search" aria-label="Search stations" placeholder="Find a station" disabled>
+      <nav id="stations" aria-label="Stations"></nav>
+      <p id="empty" hidden>No matching stations.</p>
+      <div class="note">Drag to orbit, right-drag to pan and scroll to zoom. Lower the cutaway to see inside.</div>
+    </aside>
+    <section aria-label="3D station preview">
+      <div class="heading">
+        <div>
+          <h1 id="name">Station preview</h1>
+          <select id="station" aria-label="Choose station" disabled><option>Choose station</option></select>
+          <div id="lines"></div>
+        </div>
+        <select id="part" aria-label="Choose scene" disabled><option>Whole station</option></select>
+      </div>
+      <div id="stage">
+        <canvas id="model" aria-label="3D model. Drag to orbit, right-drag to pan, scroll or pinch to zoom."></canvas>
+        <div id="loading" role="status">Opening the atlas…</div>
+        <div class="tools">
+          <button id="in" aria-label="Zoom in" title="Zoom in">+</button>
+          <button id="out" aria-label="Zoom out" title="Zoom out">−</button>
+          <button id="reset" aria-label="Fit model" title="Fit model"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></button>
+        </div>
+      </div>
+      <div class="controls">
+        <label for="cut">Cutaway</label><input type="range" id="cut" min="1" max="100" value="100" disabled>
+        <output for="cut" id="height">Full height</output>
+        <a id="notes" hidden>Station notes ↗</a>
+      </div>
+      <footer>
+        <span>Illustrative models only. Unsuitable for navigation or engineering.</span>
+        <span>© OpenStreetMap contributors · Environment Agency · TfL · Historic England</span>
+        <a id="sources" href="https://github.com/CANOPY-WORLD/canopy-geometry-tube-atlas/blob/e82d8356e13c39708aaab87a6e8df58d6f7f8038/SOURCES.md">Sources &amp; licences ↗</a>
+      </footer>
+    </section>
+  </main>
+  <script type="module" src="preview.js"></script>
+</body>
+</html>

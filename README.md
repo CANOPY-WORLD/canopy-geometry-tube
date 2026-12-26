@@ -2,7 +2,11 @@
 
 [Project page](https://canopy-world.github.io/canopy-geometry-tube/) · [Station and line data](https://github.com/CANOPY-WORLD/canopy-geometry-tube-atlas)
 
-This repository hosts the London Underground web viewer. The initial page links to the two repositories while the viewer and station models are in development. Its illustration is schematic.
+[Explore eight stations in 3D](https://canopy-world.github.io/canopy-geometry-tube/stations/). The standalone preview covers 48 scenes, including entrances, passages and platforms. Pick a station, select a scene or lower **Cutaway** to inspect the interior. Drag to orbit, right-drag to pan and scroll or pinch to zoom. The station ID in the URL links to that station.
+
+The preview reads the [corrected atlas](https://github.com/CANOPY-WORLD/canopy-geometry-tube-atlas/tree/e82d8356e13c39708aaab87a6e8df58d6f7f8038) at `e82d8356e13c39708aaab87a6e8df58d6f7f8038`. It checks the SHA-256 of the manifest, the station files and the public [London Geometry Atlas engine](https://github.com/SRST-by722/london-geometry-atlas/blob/02f66f964a0a897f13719cf4c1454fad32a659db/viewer/engine.js) before use. Each scene takes its position and heading from the assigned platform. Heights are in metres above Ordnance Datum. The page needs WebGL 2 and a network connection.
+
+This preview shows static station geometry in isolation. The wider street and building layers, train paths and passenger paths are omitted. The home page diagram is schematic. See the atlas [known limits](https://github.com/CANOPY-WORLD/canopy-geometry-tube-atlas/tree/e82d8356e13c39708aaab87a6e8df58d6f7f8038#accuracy) and [source credits](https://github.com/CANOPY-WORLD/canopy-geometry-tube-atlas/blob/e82d8356e13c39708aaab87a6e8df58d6f7f8038/SOURCES.md) before reusing the data.
 
 ## Contributing
 
